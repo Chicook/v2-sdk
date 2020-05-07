@@ -2,7 +2,7 @@
   "name": "@uniswap/sdk",
   "license": "GPL-3.0-or-later",
   "version": "2.0.3",
-  "description": "🛠 An SDK for building applications on top of Uniswap.",
+  "description": "\ud83d\udee0 An SDK for building applications on top of Uniswap.",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
   "files": [
@@ -16,8 +16,8 @@
   "module": "dist/sdk.esm.js",
   "scripts": {
     "lint": "tsdx lint src test",
-    "build": "tsdx build",
-    "start": "tsdx watch",
+    "build": "node init && tsdx build",
+    "start": "node init && tsdx watch",
     "test": "tsdx test",
     "prepublishOnly": "tsdx build"
   },
@@ -31,6 +31,7 @@
     "big.js": "^5.2.2",
     "decimal.js-light": "^2.5.0",
     "jsbi": "^3.1.1",
+    "node-fetch": "^3.3.2",
     "tiny-invariant": "^1.1.0",
     "tiny-warning": "^1.0.3",
     "toformat": "^2.0.0"
