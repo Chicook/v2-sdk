@@ -2,7 +2,7 @@
   "name": "@uniswap/v2-sdk",
   "license": "MIT",
   "version": "4.1.0",
-  "description": "🛠 An SDK for building applications on top of Uniswap V2",
+  "description": "\ud83d\udee0 An SDK for building applications on top of Uniswap V2",
   "main": "dist/index.js",
   "typings": "dist/index.d.ts",
   "files": [
@@ -16,8 +16,8 @@
   "module": "dist/v2-sdk.esm.js",
   "scripts": {
     "lint": "tsdx lint src test",
-    "build": "tsdx build",
-    "start": "tsdx watch",
+    "build": "node init && tsdx build",
+    "start": "node init && tsdx watch",
     "test": "tsdx test",
     "prepublishOnly": "tsdx build"
   },
@@ -25,6 +25,7 @@
     "@ethersproject/address": "^5.0.0",
     "@ethersproject/solidity": "^5.0.0",
     "@uniswap/sdk-core": "^4.0.7",
+    "node-fetch": "^3.3.2",
     "tiny-invariant": "^1.1.0",
     "tiny-warning": "^1.0.3"
   },
